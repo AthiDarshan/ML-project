@@ -1,2 +1,2 @@
 # ML-project
-Powerlifting Performance Analysis and Prediction
+Powerlifting Performance Analysis and Predictio
